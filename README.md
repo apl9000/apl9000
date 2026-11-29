@@ -1,7 +1,7 @@
 <h3>Quote of the day :)</h3>
 <text
-  >No man ever steps in the same river twice, for it is not the same river and he is not the same man.<br />
-  —Heraclitus</text
+  >Well begun is half done.<br />
+  —Aristotle</text
 >
 <h3>Where to find me?</h3>
 <p>
@@ -40,7 +40,7 @@
       <img alt="Mexico Flag" width="66" src="https://flagcdn.com/w80/mx.png" />
     </td>
     <td>MXN</td>
-    <td>13.79</td>
+    <td>13.78</td>
   </tr>
   <tr>
     <td>
@@ -76,4 +76,4 @@
   alt="README Update"
   src="https://github.com/apl9000/apl9000/actions/workflows/readme_update.yaml/badge.svg"
 />
-<p>Last updated: 2026-11-28 02:11:22</p>
+<p>Last updated: 2026-11-29 02:11:39</p>
